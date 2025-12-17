@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The professional portfolio for Shema Ian, a data analyst and web developer.">
+    <title>Cloudbase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cloudbase</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Cloudbase</h1>
+            <p class="subtitle">Data Analyst & Web Developer</p>
+            <p class="hero-description">
+                I build clean, functional, and impactful digital solutions where data, code, and design intersect.
+            </p>
+            <a href="#contact" class="btn">Get In Touch</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <img src="ian.jpeg" alt="Shema Ian Profile Picture" class="profile-pic">
+                <div>
+                    <p>
+                        I have a strong foundation in <strong>computer science, mathematics, and economics</strong>, and hands-on experience with
+                        <strong>Python, SQL, web technologies, R, and Stata</strong>. I believe in learning by building whether it’s client websites,
+                        data-driven projects, or growing <strong>Cloudbase</strong>, my web solutions brand.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">My Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>Building responsive and performant websites using HTML, CSS, JavaScript, and Node.js.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Data Analytics</h3>
+                    <p>Analyzing data and building reports using Python (Pandas, NumPy), R, Stata, and SQL.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Backend Systems</h3>
+                    <p>Developing server-side logic and databases with Node.js, Express, and SQLite/MySQL.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid-container">
+            <div class="grid-column">
+                <section id="experience">
+                    <h2 class="section-title">Experience</h2>
+                    <div class="job">
+                        <h3>Founder & Web Developer — Cloudbase</h3>
+                        <p class="date">2025 - Present</p>
+                        <p>Building custom websites, designing responsive UIs, and developing backend systems.</p>
+                    </div>
+                    <div class="job">
+                        <h3>Data Analyst — Projects & Training</h3>
+                        <p>Analyzed datasets using Python, R, and Stata. Earned Data Analytics Certificate from Green Stars Impact Hub.</p>
+                    </div>
+                </section>
+    
+                <section id="education">
+                    <h2 class="section-title">Education</h2>
+                    <ul>
+                        <li><strong>College Student</strong> — Computer Science & Data-Focused Studies</li>
+                        <li>Kigali Christian School — Computer Science (A’Level)</li>
+                        <li>Certified in <strong>Data Analytics</strong> — Green Stars Impact Hub</li>
+                    </ul>
+                </section>
+            </div>
+            <div class="grid-column">
+                <section id="projects">
+                    <h2 class="section-title">Projects</h2>
+                    <div class="project-card">
+                        <h3>Cloudbase Web Platform</h3>
+                        <p>A brand and platform for delivering custom web solutions, from design to deployment.</p>
+                        <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Node.js.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Admin Dashboard & Authentication System</h3>
+                        <p>A login and admin system with sessions, user roles, and content management.</p>
+                        <p><strong>Technologies:</strong> Node.js, Express, SQLite.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Data Analysis Projects</h3>
+                        <p>Data cleaning, analysis, and visualization projects using real datasets.</p>
+                        <p><strong>Technologies:</strong> Python, R, Stata.</p>
+                    </div>
+                </section>
+    
+                <section id="contact">
+                    <h2 class="section-title">Contact</h2>
+                    <ul>
+                        <li><strong>Email:</strong> <a href="mailto:ianshema1@gmail.com">ianshema1@gmail.com</a></li>
+                        <li><strong>GitHub:</strong> <a href="https://github.com/Shema-0" target="_blank" rel="noopener noreferrer">github.com/Shema-0</a></li>
+                        <li><strong>Brand:</strong> Cloudbase</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Copyright © 2025 SHEMA Ian. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
+</html>
